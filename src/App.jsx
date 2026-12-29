@@ -15,7 +15,7 @@ function MyProfile({ token, onExpired }) {
   const [message, setMessage] = useState("Loading...");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/me/profile", {
+    fetch(`${import.meta.env.VITE_API_URL}/api/me/profile`, {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then(async (res) => {

@@ -29,7 +29,7 @@ function PublicProfile({ token }) {
   // Find out which profile belongs to the logged-in user
   useEffect(() => {
     if (!token) return;
-    fetch("http://localhost:5000/api/me/profile", {
+    fetch(`${import.meta.env.VITE_API_URL}/api/me/profile`, {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => res.json())
@@ -43,7 +43,7 @@ function PublicProfile({ token }) {
     async function loadProfile() {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/profiles/${encodeURIComponent(id)}`,
+          `${import.meta.env.VITE_API_URL}/api/profiles/${encodeURIComponent(id)}`,
           { signal: controller.signal }
         );
         const data = await response.json();

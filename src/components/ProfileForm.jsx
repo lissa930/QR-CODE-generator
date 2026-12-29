@@ -2,7 +2,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { UserRound, Phone, Mail, BriefcaseBusiness, Share2 } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api/profiles";
+const API_URL = `${import.meta.env.VITE_API_URL}/api/profiles`;
 
 // form field name -> database column name
 const COLUMNS = {
