@@ -1,6 +1,6 @@
 import ProfileCard from "./ProfileCard";
 
-function Hero() {
+function Hero({ onCreateProfile }) {
   return (
     <section className="hero">
       <div className="hero-content">
@@ -18,7 +18,7 @@ function Hero() {
         </p>
 
         <div className="hero-buttons">
-          <button className="primary-btn">
+          <button className="primary-btn" onClick={onCreateProfile}>
             Create My Profile
           </button>
 
