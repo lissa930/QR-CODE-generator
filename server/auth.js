@@ -4,7 +4,7 @@ import jwt from "jsonwebtoken";
 import db from "./dbb.js";
 import process from "node:process";
 
-process.loadEnvFile(); // reads JWT_SECRET from your .env file
+
 const SECRET = process.env.JWT_SECRET;
 if (!SECRET) throw new Error("Add JWT_SECRET to your .env file");
 
